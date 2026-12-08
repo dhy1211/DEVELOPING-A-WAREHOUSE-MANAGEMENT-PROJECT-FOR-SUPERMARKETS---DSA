@@ -1,0 +1,30 @@
+SP001|Sua tuoi|Thuc pham|10000|1
+SP002|Banh mi|Thuc pham|5000|1
+SP003|Nuoc suoi|Do uong|8000|1
+SP004|Mi goi|Thuc pham|4500|1
+SP005|Duong|Gia vi|18000|1
+SP006|Muoi|Gia vi|7000|1
+SP007|Dau an|Gia vi|42000|1
+SP008|Gao|Thuc pham|25000|1
+SP009|Ca phe|Do uong|65000|1
+SP010|Tra xanh|Do uong|12000|1
+SP011|Nuoc ngot|Do uong|10000|1
+SP012|Banh quy|Thuc pham|22000|1
+SP013|Keo|Thuc pham|15000|1
+SP014|Sua chua|Thuc pham|7000|1
+SP015|Pho mai|Thuc pham|35000|1
+SP016|Bot giat|Gia dung|55000|1
+SP017|Nuoc rua chen|Gia dung|28000|1
+SP018|Dau goi|Cham soc ca nhan|45000|1
+SP019|Kem danh rang|Cham soc ca nhan|22000|1
+SP020|Khan giay|Gia dung|18000|1
+SP021|Trung ga|Thuc pham|32000|1
+SP022|Thit hop|Thuc pham|27000|1
+SP023|Ca hop|Thuc pham|24000|1
+SP024|Tuong ot|Gia vi|12000|1
+SP025|Nuoc mam|Gia vi|30000|1
+SP026|Hat nem|Gia vi|25000|1
+SP027|Bim bim|Thuc pham|10000|1
+SP028|Socola|Thuc pham|35000|1
+SP029|Sua dac|Thuc pham|26000|1
+SP030|Nuoc trai cay|Do uong|14000|1

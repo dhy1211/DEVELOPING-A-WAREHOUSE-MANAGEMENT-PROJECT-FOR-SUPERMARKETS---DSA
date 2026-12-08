@@ -1,6 +1,11 @@
 # Developing a Warehouse Management Project for Supermarkets (DSA)
 Đồ án môn Cấu trúc dữ liệu và giải thuật, viết bằng **C++**.
 Thực hiện bởi **Nhóm 4TL**, Trường Đại học Giao thông Vận tải TP. Hồ Chí Minh.
+## Thành viên nhóm
+Bành Đức Huy,
+Nguyễn Hữu Hậu,
+Lê Đức Chức,
+Nguyễn Gia Bảo.
 
 ## Giới thiệu
 Hệ thống quản lý kho siêu thị, kết hợp thuật toán **QuickSort**, hàng đợi **FIFO** và cấu trúc cây **B-Tree**.
@@ -29,8 +34,3 @@ Hệ thống quản lý kho siêu thị, kết hợp thuật toán **QuickSort**
 - Cảnh báo hàng sắp hết hạn trong 7 ngày (sắp xếp theo hạn sử dụng)
 - Báo cáo giá trị tồn kho theo nhóm
 - Top 10 mặt mặt hàng bán chạy nhất trong tháng
-## Thành viên nhóm
-Bành Đức Huy,
-Nguyễn Hữu Hậu,
-Lê Đức Chức,
-Nguyễn Gia Bảo.

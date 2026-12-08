@@ -30,7 +30,7 @@ Hệ thống quản lý kho siêu thị, kết hợp thuật toán **QuickSort**
 - Báo cáo giá trị tồn kho theo nhóm
 - Top 10 mặt mặt hàng bán chạy nhất trong tháng
 ## Thành viên nhóm
-Bành Đức Huy
-Nguyễn Hữu Hậu
-Lê Đức Chức
-Nguyễn Gia Bảo
+Bành Đức Huy,
+Nguyễn Hữu Hậu,
+Lê Đức Chức,
+Nguyễn Gia Bảo.
